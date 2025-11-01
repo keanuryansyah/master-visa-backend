@@ -12,7 +12,10 @@ const app = express();
 
 // Konfigurasi CORS
 app.use(cors({
-    origin: "http://localhost:3000",
+    origin: [
+        "http://localhost:3000",
+        "https://master-visa-frontend.vercel.app" // domain frontend kamu di Vercel
+    ],
     credentials: true,
     methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
